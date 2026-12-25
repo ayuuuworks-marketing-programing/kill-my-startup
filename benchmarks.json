@@ -1,0 +1,30 @@
+{
+  "us_eu": {
+    "meta_ads":        { "cpm": 14.0, "base_ctr": 0.012, "base_cvr": 0.025, "unit": "impressions" },
+    "google_search":   { "cpm": 35.0, "base_ctr": 0.045, "base_cvr": 0.040, "unit": "impressions" },
+    "cold_outreach":   { "cpm": 50.0, "base_ctr": 0.060, "base_cvr": 0.030, "unit": "messages" },
+    "influencer_ugc":  { "cpm": 18.0, "base_ctr": 0.020, "base_cvr": 0.030, "unit": "views" },
+    "organic_content": { "cpm": 5.0,  "base_ctr": 0.015, "base_cvr": 0.015, "unit": "views" }
+  },
+  "india_tier1": {
+    "meta_ads":        { "cpm": 180.0, "base_ctr": 0.015, "base_cvr": 0.020, "unit": "impressions" },
+    "google_search":   { "cpm": 450.0, "base_ctr": 0.040, "base_cvr": 0.035, "unit": "impressions" },
+    "cold_outreach":   { "cpm": 500.0, "base_ctr": 0.050, "base_cvr": 0.025, "unit": "messages" },
+    "influencer_ugc":  { "cpm": 250.0, "base_ctr": 0.022, "base_cvr": 0.025, "unit": "views" },
+    "organic_content": { "cpm": 80.0,  "base_ctr": 0.018, "base_cvr": 0.012, "unit": "views" }
+  },
+  "india_tier2_3": {
+    "meta_ads":        { "cpm": 90.0,  "base_ctr": 0.018, "base_cvr": 0.012, "unit": "impressions" },
+    "google_search":   { "cpm": 220.0, "base_ctr": 0.035, "base_cvr": 0.020, "unit": "impressions" },
+    "cold_outreach":   { "cpm": 300.0, "base_ctr": 0.040, "base_cvr": 0.015, "unit": "messages" },
+    "influencer_ugc":  { "cpm": 120.0, "base_ctr": 0.025, "base_cvr": 0.018, "unit": "views" },
+    "organic_content": { "cpm": 40.0,  "base_ctr": 0.020, "base_cvr": 0.010, "unit": "views" }
+  },
+  "global": {
+    "meta_ads":        { "cpm": 10.0, "base_ctr": 0.013, "base_cvr": 0.020, "unit": "impressions" },
+    "google_search":   { "cpm": 25.0, "base_ctr": 0.040, "base_cvr": 0.035, "unit": "impressions" },
+    "cold_outreach":   { "cpm": 40.0, "base_ctr": 0.055, "base_cvr": 0.025, "unit": "messages" },
+    "influencer_ugc":  { "cpm": 14.0, "base_ctr": 0.020, "base_cvr": 0.025, "unit": "views" },
+    "organic_content": { "cpm": 4.0,  "base_ctr": 0.015, "base_cvr": 0.012, "unit": "views" }
+  }
+}
